@@ -4,6 +4,8 @@
 <a href="#schedulegroup_id-get">/schedule/{group_id} (GET)</a>,<br/>
 <a href="#schedulegroup_id-post">/schedule/{group_id} (POST)</a>,<br/>
 <a href="#schedulegroup_idclass_id-post">/schedule/{group_id}/{class_id} (POST)</a>,<br/>
+<a href="schedulefaculties">/schedule/faculties</a>,<br/>
+<a href="schedulegroups">/schedule/groups</a><br/>
 
 ### /schedule/my
 **Type:** GET<br/>
@@ -98,3 +100,33 @@ replace schedule with data parameter
 **Params:** data - json array, <a href="#class">see info</a><br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 replace class schedule with data parameter
+
+### /schedule/faculties
+**Type:** GET<br/>
+**Params:** <br/>
+**Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
+Array:<br/>
+```
+[
+ {
+   "id": int,
+   "name": string,
+   ...
+ }, ...
+]
+```
+
+### /schedule/groups
+**Type:** GET<br/>
+**Params:** <br/>
+**Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
+Array:<br/>
+```
+[
+ {
+  "id": int,
+  "name": string,
+  ...
+ }, ...
+]
+```
