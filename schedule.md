@@ -4,8 +4,8 @@
 <a href="#schedulegroup_id-get">/schedule/{group_id} (GET)</a>,<br/>
 <a href="#schedulegroup_id-post">/schedule/{group_id} (POST)</a>,<br/>
 <a href="#schedulegroup_idclass_id-post">/schedule/{group_id}/{class_id} (POST)</a>,<br/>
-<a href="schedulefaculties">/schedule/faculties</a>,<br/>
-<a href="schedulegroups">/schedule/groups</a><br/>
+<a href="#schedulefaculties">/schedule/faculties</a>,<br/>
+<a href="#schedulegroups">/schedule/groups</a><br/>
 
 ### /schedule/my
 **Type:** GET<br/>
