@@ -1,5 +1,5 @@
 <a href="#schedulemy">/schedule/my</a>,<br/>
-<a href="#schedulegroupidget">/schedule/{group_id} (GET)</a>,<br/>
+<a href="#schedulegroup_id-get">/schedule/{group_id} (GET)</a>,<br/>
 
 ### /schedule/my
 **Type:** GET<br/>
