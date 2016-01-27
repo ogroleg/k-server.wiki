@@ -9,7 +9,7 @@
 
 ### /schedule/my
 **Type:** GET<br/>
-**Params:** faculty - int<br/>
+**Params:** <br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 <a name="array">Array:</a><br/>
 ```
@@ -118,7 +118,7 @@ Array:<br/>
 
 ### /schedule/groups
 **Type:** GET<br/>
-**Params:** <br/>
+**Params:** faculty_id - int<br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 Array:<br/>
 ```
