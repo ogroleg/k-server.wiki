@@ -9,7 +9,7 @@
 
 ### /schedule/my
 **Type:** GET<br/>
-**Params:** <br/>
+**Params:** faculty - int<br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 <a name="array">Array:</a><br/>
 ```
