@@ -13,6 +13,9 @@ Array:<br/>
  }
 ]
 ```
+[{
+    "classes": [monday_data, ..., sunday_data]
+}]
 someday_data:<br/>
 [lesson1,<br/>
  lesson2,<br/>
