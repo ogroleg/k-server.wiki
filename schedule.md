@@ -18,13 +18,13 @@
 ```
 someday_data:<br/>
 ```
-[lesson1,
- lesson2,
- lesson3,
+[class1,
+ class2,
+ class3,
  ...
 ]
 ```
-somelesson_data:<br/>
+<a name="class">someclass_data:</a><br/>
 ```
 {
  "id": int,
@@ -83,16 +83,16 @@ Array example:<br/>
 **Type:** GET<br/>
 **Params:** <br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
-<a href="#schedulemy">Info about array</a>
+<a href="#array">Info about array</a>
 
 ### /schedule/{group_id} (POST)
 **Type:** POST<br/>
-**Params:** data - json array, <a href="#schedulemy">see info</a><br/>
+**Params:** data - json array, <a href="#array">see info</a><br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 replace schedule with data parameter
 
 ### /schedule/{group_id}/{class_id} (POST)
 **Type:** POST<br/>
-**Params:** data - json array, <a href="#schedulemy">see info</a><br/>
+**Params:** data - json array, <a href="#class">see info</a><br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 replace class schedule with data parameter
