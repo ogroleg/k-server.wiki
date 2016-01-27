@@ -9,7 +9,7 @@ Array:<br/>
 [
  {
   "classes": 
-   [[...], [...], ...]
+   ["monday_data", ..., "sunday_data"]
  }
 ]
 ```
