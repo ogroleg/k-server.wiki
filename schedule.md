@@ -5,12 +5,14 @@
 **Params:** <br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 Array:<br/>
-[<br/>
- {<br/>
-  "classes": <br/>
-   [monday_data, tuesday_data, ..., saturday_data, sunday_data]<br/>
- }<br/>
-]<br/>
+```json
+[
+ {
+  "classes": 
+   [monday_data, tuesday_data, ..., saturday_data, sunday_data]
+ }
+]
+```
 someday_data:<br/>
 [lesson1,<br/>
  lesson2,<br/>
