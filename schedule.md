@@ -5,18 +5,21 @@
 **Params:** <br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 Array:<br/>
-```json
+```
 [
  {
   "classes": 
-   ["monday_data", "tuesday_data",]
+   [monday_data, tuesday_data, ...]
  }
 ]
+```
 someday_data:<br/>
-```json
-["lesson1",
- "lesson2",
- "lesson3",]
+```
+[lesson1,
+ lesson2,
+ lesson3,
+ ...
+]
 ```
 somelesson_data:<br/>
 ```
@@ -33,37 +36,45 @@ somelesson_data:<br/>
 }
 ```
 teacher_data:<br/>
-{<br/>
- "id": int,<br/>
- "name": string,<br/>
- "surname": string,<br/>
- "last_name": string}<br/>
+```
+{
+ "id": int,
+ "name": string,
+ "surname": string,
+ "last_name": string
+}
+```
 classroom_data:<br/>
-{<br/>
- "id": int,<br/>
- "faculty_name": string,<br/>
- "faculty_id": int,<br/>
- "name": string}<br/>
+```
+{
+ "id": int,
+ "faculty_name": string,
+ "faculty_id": int,
+ "name": string
+}
+```
 Array example:<br/>
-[<br/>
- {<br/>
-  "classes":   [<br/>
-                 [<br/>
-                   {<br/>
-                     "id": 1234,<br/>
-                     "num": 0,<br/>
-                     "week": 0,<br/>
-                     "start": 520,<br/>
-                     "end": 600,<br/>
-                     "name": "Math",<br/>
-                     "teachers": [{"id": 241, "name": "Ivan", "surname": "Ivanov", "last_name": "Ivanovich"}],<br/>
-                     "classrooms": [{"id": 175, "faculty_name": "mehmat", "faculty_id": 3, "name": "209"}],<br/>
-                     "type": 0,<br/>
-                   },<br/>
-                 ],<br/>
-               ]<br/>
- }<br/>
-]<br/>
+```
+[
+ {
+  "classes":   [
+                 [
+                   {
+                     "id": 1234,
+                     "num": 0,
+                     "week": 0,
+                     "start": 520,
+                     "end": 600,
+                     "name": "Math",
+                     "teachers": [{"id": 241, "name": "Ivan", "surname": "Ivanov", "last_name": "Ivanovich"}],
+                     "classrooms": [{"id": 175, "faculty_name": "mehmat", "faculty_id": 3, "name": "209"}],
+                     "type": 0,
+                   },
+                 ],
+               ]
+ }
+]
+```
 <br/>
 <br/>
 <br/>
