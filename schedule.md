@@ -13,21 +13,25 @@ Array:<br/>
  }
 ]
 someday_data:<br/>
-[lesson1,<br/>
- lesson2,<br/>
- lesson3, ...]<br/>
+```json
+["lesson1",
+ "lesson2",
+ "lesson3",]
+```
 somelesson_data:<br/>
-{<br/>
- "id": int,<br/>
- "num": int,<br/>
- "week": int,<br/>
- "start": int (minutes from 00:00),<br/>
- "end": int (minutes from 00:00),<br/>
+```
+{
+ "id": int,
+ "num": int,
+ "week": int,
+ "start": int (minutes from 00:00),
+ "end": int (minutes from 00:00),
  "name": string,<br/>
- "teachers": array of teacher_data,<br/>
- "classrooms": array of classroom_data,<br/>
- "type": int<br/>
-}<br/>
+ "teachers": array of teacher_data,
+ "classrooms": array of classroom_data,
+ "type": int
+}
+```
 teacher_data:<br/>
 {<br/>
  "id": int,<br/>
