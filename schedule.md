@@ -1,4 +1,5 @@
 <a href="#schedulemy">/schedule/my</a>,<br/>
+<a href="#schedulegroupidget">/schedule/{group_id} (GET)</a>,<br/>
 
 ### /schedule/my
 **Type:** GET<br/>
@@ -75,6 +76,11 @@ Array example:<br/>
  }
 ]
 ```
-<br/>
+
+### /schedule/{group_id} (GET)
+**Type:** GET<br/>
+**Params:** <br/>
+**Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
+<a href="#schedulemy">Info about array</a>
 <br/>
 <br/>
