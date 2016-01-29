@@ -129,7 +129,8 @@ Array:<br/>
    "name": string
    }
    ,...
-  ],
+  ]
+ },
  {"2 bachelor":
    ...
  }, ...
