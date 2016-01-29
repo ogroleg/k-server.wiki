@@ -123,10 +123,15 @@ Array:<br/>
 Array:<br/>
 ```
 [
- {
-  "id": int,
-  "name": string,
-  ...
+ {"1 bachelor":
+  [{
+   "id": int,
+   "name": string
+   }
+   ,...
+  ],
+ {"2 bachelor":
+   ...
  }, ...
 ]
 ```
