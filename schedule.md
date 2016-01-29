@@ -124,15 +124,14 @@ Array:<br/>
 ```
 [
  {"1 bachelor":
-  [
-   {
-   "id": int,
-   "name": string
-   }
-   ,...
-  ]
- },
- {"2 bachelor":
+   [
+    {
+    "id": int,
+    "name": string
+    }
+    ,...
+   ],
+  "2 bachelor":
    ...
  }, ...
 ]
