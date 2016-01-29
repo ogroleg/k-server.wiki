@@ -118,7 +118,7 @@ Array:<br/>
 
 ### /schedule/groups
 **Type:** GET<br/>
-**Params:** faculty_id - int<br/>
+**Params:** faculty - int<br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 Array:<br/>
 ```
