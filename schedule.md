@@ -124,7 +124,8 @@ Array:<br/>
 ```
 [
  {"1 bachelor":
-  [{
+  [
+   {
    "id": int,
    "name": string
    }
