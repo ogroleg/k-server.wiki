@@ -105,13 +105,13 @@ Array example:<br/>
 
 ### /schedule/{group_id} (POST)
 **Type:** POST<br/>
-**Params:** data - json array, <a href="#array">see info</a><br/>
+**Params:** data - json, <a href="#array">see info</a><br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 replace schedule with data parameter
 
 ### /schedule/{group_id}/{class_id} (POST)
 **Type:** POST<br/>
-**Params:** data - json array, <a href="#class">see info</a><br/>
+**Params:** data - json, <a href="#class">see info</a><br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 replace class schedule with data parameter
 
