@@ -101,7 +101,7 @@ Array example:<br/>
 ### /schedule/{group_id} (POST)
 **Type:** POST<br/>
 **Params:** data - json, <a href="#array">see info</a><br/>
-**Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
+**Response:** json {"status": int_code, "result": [], "error": int_code}<br/>
 replace schedule with data parameter<br/>
 data - словник, який має виглядати аналогічно тому розкладу, який отримується через GET запит.<br/>
 але є певні обмеження на поля конкретних занять:<br/>
