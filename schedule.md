@@ -7,10 +7,6 @@
 <a href="#schedulefaculties">/schedule/faculties</a>,<br/>
 <a href="#schedulegroups">/schedule/groups</a><br/>
 
-### /schedule/my
-**Type:** GET<br/>
-**Params:** <br/>
-**Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
 <a name="array">Array:</a><br/>
 ```
 [
@@ -107,13 +103,58 @@ Array example:<br/>
 **Type:** POST<br/>
 **Params:** data - json, <a href="#array">see info</a><br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
-replace schedule with data parameter
+replace schedule with data parameter<br/>
+data - словник, який має виглядати аналогічно тому розкладу, який отримується через GET запит.<br/>
+але є певні обмеження на поля конкретних занять:<br/>
+* num, week, type - типу int, при цьому >=0
+* start, end - типу int, при цьому >=0 && <=60*24
+* day - типу int, при цьому >=0 && <=6
+* teachers, classrooms варто передавати як масиви id
+приклад параметру data:<br/>
+```
+{"weeks":
+ {"1":
+  [
+   [
+    {
+     "classrooms": [1, 2, 3, 4],
+     "end": 1,
+     "name": "math",
+     "start": 1,
+     "num": 1,
+     "teachers": [1, 2, 3],
+     "type": 2
+    }
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ }
+}
+```
+
 
 ### /schedule/{group_id}/{class_id} (POST)
 **Type:** POST<br/>
 **Params:** data - json, <a href="#class">see info</a><br/>
 **Response:** json {"status": int_code, "result": array, "error": int_code}<br/>
-replace class schedule with data parameter
+replace class schedule with data parameter<br/>
+допускає зміну окремих полів без необхідності передавати всі дані заняття<br/>
+допустимі поля: num, week, type, day, start, end, name, teachers, classrooms<br/>
+приклад data (конкретні обмеження читай у попередньому методі):<br/>
+```
+{"teachers": [1, 2]}
+```
+при цьому на кожне передане поле (із допустимих) у словнику, що знаходиться у result буде знаходитися булева відповідь успішності на зразок:<br/>
+```
+{"status": 1, "result": [{"teachers": true}], "error": 0}
+```
+Всі поля, позначені як true будуть успішно збережені, натомість всі поля з false будуть проігноровані і не оновлені.
+
 
 ### /schedule/faculties
 **Type:** GET<br/>
