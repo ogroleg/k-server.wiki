@@ -1,6 +1,5 @@
 ## /schedule
 
-<a href="#schedulemy">/schedule/my</a>,<br/>
 <a href="#schedulegroup_id-get">/schedule/{group_id} (GET)</a>,<br/>
 <a href="#schedulegroup_id-post">/schedule/{group_id} (POST)</a>,<br/>
 <a href="#schedulegroup_idclass_id-post">/schedule/{group_id}/{class_id} (POST)</a>,<br/>
