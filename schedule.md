@@ -15,8 +15,14 @@
 ```
 [
  {
-  "classes": 
-   [monday_data, tuesday_data, ...]
+  "weeks": 
+   {
+    "0":
+     [monday_data, tuesday_data, ...],
+    "1":
+     [monday_data, tuesday_data, ...],
+    ...
+   }
  }
 ]
 ```
@@ -33,7 +39,6 @@ someday_data:<br/>
 {
  "id": int,
  "num": int,
- "week": int,
  "start": int (minutes from 00:00),
  "end": int (minutes from 00:00),
  "name": string,<br/>
@@ -55,7 +60,7 @@ classroom_data:<br/>
 ```
 {
  "id": int,
- "faculty_name": string,
+ "faculty": string,
  "faculty_id": int,
  "name": string
 }
@@ -64,12 +69,17 @@ Array example:<br/>
 ```
 [
  {
-  "classes":   [
+  "weeks":
+     {
+        "1":   
+               [
+                 [],  # monday_data
+                 [],  # tuesday_data
+                 [],
                  [
                    {
                      "id": 1234,
                      "num": 0,
-                     "week": 0,
                      "start": 520,
                      "end": 600,
                      "name": "Math",
@@ -78,7 +88,11 @@ Array example:<br/>
                      "type": 0,
                    },
                  ],
+                 [],
+                 [],
+                 [],  # sunday_data
                ]
+     }
  }
 ]
 ```
