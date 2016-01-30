@@ -48,7 +48,7 @@ teacher_data:<br/>
  "id": int,
  "name": string,
  "surname": string,
- "last_name": string
+ "middle_name": string
 }
 ```
 classroom_data:<br/>
@@ -73,7 +73,7 @@ Array example:<br/>
                      "start": 520,
                      "end": 600,
                      "name": "Math",
-                     "teachers": [{"id": 241, "name": "Ivan", "surname": "Ivanov", "last_name": "Ivanovich"}],
+                     "teachers": [{"id": 241, "name": "Ivan", "surname": "Ivanov", "middle_name": "Ivanovich"}],
                      "classrooms": [{"id": 175, "faculty_name": "mehmat", "faculty_id": 3, "name": "209"}],
                      "type": 0,
                    },
